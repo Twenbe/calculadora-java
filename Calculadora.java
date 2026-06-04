@@ -11,4 +11,7 @@ public class Calculadora {
         System.out.println("La suma es: " + suma);
         scanner.close();
     }
+    public static int multiplicar(int a, int b) {
+        return a * b;
+    }
 }
